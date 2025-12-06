@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "baseUrl": "./",
+    "paths": {
+      "@/*": [
+        "src/*"
+      ]
+    },
+    "module": "ESNext",
+    "moduleResolution": "bundler", // ⬅⬅ 요거가 핵심!!
+    "jsx": "react-jsx",
+    "allowJs": true,
+    "checkJs": false,
+    "types": [
+      "vite/client"
+    ]
+  },
+  "include": [
+    "src",
+    "vite.config.*"
+  ]
+}
